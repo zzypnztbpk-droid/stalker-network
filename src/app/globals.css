@@ -1,0 +1,56 @@
+@import "tailwindcss";
+
+:root {
+  --background: #0a0f0a;
+  --foreground: #e0e0e0;
+  --panel: #1a1f1a;
+  --accent: #f5d76e;
+  --danger: #c0392b;
+  --graphite: #2c3333;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-panel: var(--panel);
+  --color-accent: var(--accent);
+  --color-danger: var(--danger);
+  --color-graphite: var(--graphite);
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  margin: 0;
+  min-height: 100vh;
+}
+
+.panel {
+  background: var(--panel);
+  border: 1px solid #333;
+  border-radius: 4px;
+  box-shadow: inset 0 0 10px rgba(0,0,0,0.5);
+}
+
+.tactical-btn {
+  background: var(--graphite);
+  color: var(--accent);
+  border: 1px solid var(--accent);
+  padding: 8px 16px;
+  font-family: monospace;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  transition: all 0.2s;
+}
+
+.tactical-btn:hover {
+  background: var(--accent);
+  color: #000;
+}
+
+.coord {
+  font-family: 'Courier New', monospace;
+  color: var(--accent);
+  font-size: 0.85rem;
+}
